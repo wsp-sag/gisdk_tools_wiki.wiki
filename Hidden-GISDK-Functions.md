@@ -44,3 +44,26 @@ _Returns_: A coordinate object of the midpoint
 ```
 midpoint = RunMacro("get midpoint along line", 25347)
 ```
+
+### ConnectCentroid()
+Automates the creation of centroid connectors. Can also be used for other reasons like walk link creation.  
+`ConnectCentroid(link_layer, node_layer_set, opts)`
+  * `link_layer` - String - name of link layer
+  * `node_layer_set` - String - name of node layer and selection set of centroids separated by "|"
+  * `opts.[Snap Distance]` - Real - maximum length of centroid connectors
+  * `opts.Slices` - Integer - Number of centroids to create. Setting this to 4 slices 360 degrees into four, 90-degree sectors and will attempt to draw one link per sector.
+  * `opts.Link` - String - optional field spec where new links can be tagged
+  * `opts.[Tag value] - Varies - optional value to tag new links with
+  * `opts.[Target Nodes] - String - optional layer set of nodes that are available for connection
+
+_Returns_: "None"  
+```
+opts = null
+opts.[Snap Distance] = maxLength           // max distance (mi)
+opts.Slices = maxLinks                     // max connections
+opts.Link = lLyr + ".ConnectionLink"
+opts.[Tag value] = type
+opts.[Split Links] = "False"
+opts.[Target Nodes] = nLyr + "|" + targetNodeSet
+ConnectCentroid(lLyr,nLyr + "|" + centroidSet,opts)
+```
