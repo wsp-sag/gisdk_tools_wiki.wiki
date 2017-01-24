@@ -53,8 +53,13 @@ Automates the creation of centroid connectors. Can also be used for other reason
   * `opts.[Snap Distance]` - Real - maximum length of centroid connectors
   * `opts.Slices` - Integer - Number of centroids to create. Setting this to 4 slices 360 degrees into four, 90-degree sectors and will attempt to draw one link per sector.
   * `opts.Link` - String - optional field spec where new links can be tagged
+  * `opts.Node` - String - optional field spec where nodes can be tagged
   * `opts.[Tag value]` - Varies - optional value to tag new links with
   * `opts.[Target Nodes]` - String - optional layer set of nodes that are available for connection
+  * `opts.[Mid Block]` - T/F - if the split should be made mid block (defaults to false)
+  * `opts.[Split Set]` - String - layer_set of links for spliting
+  * `opts.Zone` - String - layer_set of zones whose boundaries must not be violated
+  * `opts.[split links]` - T/F - Default option for treatment of links (default value is true)
 
 _Returns_: "None"  
 ```
