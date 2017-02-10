@@ -15,6 +15,19 @@ Example
 
 # Functions
 
+### RunMacro("G30 new map")
+Quickly creates a new map from a geographic file. Also establishes default layer settings.  
+Basically, this is the macro run when you drag/drop or open a geographic file in TC.
+`RunMacro("G30 new map", dbd)`
+  * `dbd` - String - Full path to geographic file to map
+
+_Returns_: None 
+```
+hwy_dbd = scen_dir + "inputs/network/Scenario Line Layer.dbd"
+map = RunMacro("G30 new map", hwy_dbd)
+{nlyr, llyr} = GetDBLayers(hwy_dbd)
+```
+
 ### CreateMatrixFromScratch()
 Allows the user to create an empty matrix by simply specifying the dimensions.  
 `CreateMatrixFromScratch(mtx_label, num_rows, num_columns, opts)`
