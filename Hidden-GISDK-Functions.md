@@ -21,7 +21,7 @@ Basically, this is the macro run when you drag/drop or open a geographic file in
 `RunMacro("G30 new map", dbd)`  
   * `dbd` - String - Full path to geographic file to map
 
-_Returns_: None 
+_Returns_: map name
 ```
 hwy_dbd = scen_dir + "inputs/network/Scenario Line Layer.dbd"
 map = RunMacro("G30 new map", hwy_dbd)
