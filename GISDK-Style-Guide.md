@@ -71,6 +71,8 @@ Unlike their recommendation, do not assume that the reader of your code will und
 
 ### Looping
 
+Update: As of V6, TransCAD does support "foreach" style looping. The style below still applies if you are writing code for V5 or earlier applications, but use "for i in array" going forward. (Vectors and other collection types work, too.)
+
 Unlike Python or R, GISDK does not support the following looping syntax:
 
     for i in array
