@@ -25,7 +25,7 @@ functions in the gisdk_tools library, make sure to compile the "!Compile
 This.lst" file in the gisdk_tools folder - not just the "load_counts.rsc" file.
 
 This guide assumes you are familiar with running dialog boxes and/or setting up
-add-ins in TransCAD and does provide those basic steps. If you are not, see the
+add-ins in TransCAD and does not provide those basic steps. If you are not, see the
 TransCAD help page "Installing and Running Add-Ins" or look to model user's
 guides for concrete examples.
 
