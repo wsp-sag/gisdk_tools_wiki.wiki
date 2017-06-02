@@ -58,6 +58,14 @@ count loading macro for the OahuMPO master highway network and count layers.
     * Can be the "ID" field (as in Oahu) or a different field.
   * Count Volume
     * This field contains the volume that will be assigned to the links.
+  * Max Search Distance (ft)
+    * This is the maximum radius around the count point to search for links.
+    * If no links is found within this radius, the point is skipped.
+    * Default: 100 ft
+  * ROW Distance (ft)
+    * This is the length of the perpendicular line drawn through the count
+      point. It represents the cross section width.
+    * Default: 200 ft
 
 Pressing "Load Counts" will start the process. The "Clear Workspace" button is
 provided to quickly reset all open items if the procedure crashes.
