@@ -28,26 +28,6 @@ map = RunMacro("G30 new map", hwy_dbd)
 {nlyr, llyr} = GetDBLayers(hwy_dbd)
 ```
 
-### CreateMatrixFromScratch()
-Allows the user to create an empty matrix by simply specifying the dimensions.  
-`CreateMatrixFromScratch(mtx_label, num_rows, num_columns, opts)`
-  * `mtx_label` - String - Label of the new matrix
-  * `num_rows` - Integer - Number of rows in the matrix
-  * `num_cols` - Integer - Number of columns in the matrix
-  * `opts.[File Name]` - String - Full path of the matrix file to be created
-  * `opts.Type` - String - Whether the matrix holds "float" or "integer" values
-  * `opts.Tables` - Array of strings - List of core names that the matrix is to contain
-
-_Returns_: Matrix handle of the new matrix
-```
-numtaz = 1000
-opts = null
-opts.[File Name] = “foo/bar.mtx”
-opts.[Type] = "float"
-opts.[Tables] = {"SOV", "HOV", "SUT", "MUT"}
-CreateMatrixFromScratch("AM Trip", numtaz, numtaz, opts)
-```
-
 ### RunMacro("get midpoint along line")
 Finds the midpoint of a link. The link layer must be open in a map and be the currently active layer.  
 `midpoint = RunMacro("get midpoint along line", link_id)`
