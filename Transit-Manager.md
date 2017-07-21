@@ -47,7 +47,8 @@ haven't changed.
 
 The first requirement is that the model make use of a master route system. This
 route system would have every route of interest coded. Scenarios are then created
-by choosing from these master routes.
+by choosing from these master routes. As a result, each master route must have a
+project ID in a field labelled "ProjID".
 
 Because the scenario route system is created by linking stops together, stops
 also work as guide posts. If a route takes an odd path to serve additional
