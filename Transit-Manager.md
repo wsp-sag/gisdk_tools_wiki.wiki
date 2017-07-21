@@ -1,0 +1,125 @@
+# Intro
+
+`gisdk_tools` contains a generalized transit manager. Given a list of project IDs, it transfers routes from a master highway network to a scenario highway network. It also includes reporting features to review how well the process performed.
+
+# Setup (for developers)
+
+This manager is a macro designed to be called during the scenario creation
+process of a model run, and as a result, has no associated GUI. While a
+stand-alone GUI could be developed, it would inevitably lead to a
+more-complicated scenario creation process.
+
+After bringing in `gisdk_tools` as a submodule to your project, simply call
+the main macro with the appropriate arguments. See the example below.
+
+```
+Macro "test"
+
+  model_dir = "Y:\\projects/OahuMPO/Repo"
+  scen_dir = model_dir + "/scenarios/test"
+  opts = null
+  opts.master_rts = model_dir + "/generic/inputs/master_network/Oahu Route System 102907.rts"
+  opts.scen_hwy = scen_dir + "/inputs/network/Scenario Line Layer.dbd"
+  opts.proj_list = scen_dir + "/TransitProjectList.csv"
+  opts.centroid_qry = "[Zone Centroid] = 'Y'"
+  opts.output_rts_file = "Scenario Route System.rts"
+  RunMacro("Transit Project Management", opts)
+
+  ShowMessage("Done")
+EndMacro
+```
+
+# How it works
+
+In the master route system, each route includes specific stop locations. These
+stop locations are spatially joined to the scenario highway network's node layer.
+The scenario route is then created by drawing a route along the path of
+scenario nodes.
+
+In future year scenarios, areas of the highway network can look very different
+than the base year. For example, a road where a bus ran in the base year may
+be closed. This tool will find a new shortest path between the stops that
+haven't changed.
+
+# How to manage transit using this tool
+
+## Master Transit Route System
+
+The first requirement is that the model make use of a master route system. This
+route system would have every route of interest coded. Scenarios are then created
+by choosing from these master routes.
+
+Because the scenario route system is created by linking stops together, stops
+also work as guide posts. If a route takes an odd path to serve additional
+areas, the stops placed along that path will make sure the scenario route
+matches. If a scenario route does not match well, consider adding more stops.
+
+## TransitProjectList.csv
+
+This file, specific to each scenario, contains a list of transit project IDs to
+include.
+
+![](images/transit_manager/transitprojectlist1.png)
+
+Optionally, it can also override the master route attributes. To do so, simply
+duplicate a field name from the master route system and enter a value. This
+eliminates the need to code duplicate routes simply to capture attribute changes
+(e.g. an identical route but with shorter headways). If using the override
+columns (as in the picture below), empty cells simply mean that the master
+attribute will be used.
+
+![](images/transit_manager/transitprojectlist2.png)
+
+The solution here is to move the orange stop to the correct blue node in the
+master network.
+
+## rts_creation_results.csv
+
+This report will be located in the same directory as the scenario route system
+created by the transit manager. It contains information useful to determine if
+the transfer process worked well.
+
+![](images/transit_manager/rts_creation_results.png)
+
+The most useful statistics compare the route length between the master and
+scenario route systems. Large deviations, either in absolute or percentage
+terms, indicate a problem that needs manual review. Additionally, a count of
+the number of missing stops is provided.
+
+# Example issues and solutions
+
+The two most common problems encountered is that the scenario route will either
+be longer or shorter than the master route.
+
+## Scenario route is too long
+
+Sometimes, the scenario route will be longer than the master route. This usually
+happens when the spatial join assigns a stop to an incorrect scenario node. The
+shortest path then might require that the route loop back to reach that node. In
+the image below, the master route is on the left. The nearest blue node to the
+orange stop is on a different link. Because the stop and node are very near
+each other, the spatial join assumes the stop must be on that node. This results
+in a route that looks very different, as these parallel links represent two
+opposing directions of a highway.
+
+![](images/transit_manager/route_too_long.png)
+
+
+## Scenario route is too short
+
+When checking the report, you may find that the scenario route is instead much
+shorter than the master route. This can often be caused by missing stops in the
+master route system. In the image below, the master route is on the left, and it
+is missing stops on the east side of the route. The scenario route ends at the
+last stop.
+
+![](images/transit_manager/route_too_short.png)
+
+Another potential problem is a long express route with limited or no stops in
+the middle of the route. It is possible for the shortest path between stops
+to be a different route than what is coded in the master route. If this happens,
+trade offs must be made, but there are three potential options:
+
+  * Accept the difference in routing if the time/distance difference is minor.
+  * Add an extra stop to the middle of the master route to improve the path.
+  * Manually correct the scenario route.
