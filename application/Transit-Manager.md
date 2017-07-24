@@ -1,4 +1,4 @@
-# Intro
+# Overview
 
 `gisdk_tools` contains a generalized transit manager. Given a list of project IDs, it transfers routes from a master highway network to a scenario highway network. It also includes reporting features to review how well the process performed.
 
@@ -64,7 +64,7 @@ matches. If a scenario route does not match well, consider adding more stops.
 This file, specific to each scenario, contains a list of transit project IDs to
 include.
 
-![test][transitprojectlist1]
+![](images/transit_manager/transitprojectlist1.png)
 
 Optionally, it can also override the master route attributes. To do so, simply
 duplicate a field name from the master route system and enter a value. This
