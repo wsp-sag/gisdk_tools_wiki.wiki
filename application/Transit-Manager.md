@@ -64,7 +64,7 @@ matches. If a scenario route does not match well, consider adding more stops.
 This file, specific to each scenario, contains a list of transit project IDs to
 include.
 
-![][transitprojectlist1.png]
+![test][transitprojectlist1]
 
 Optionally, it can also override the master route attributes. To do so, simply
 duplicate a field name from the master route system and enter a value. This
