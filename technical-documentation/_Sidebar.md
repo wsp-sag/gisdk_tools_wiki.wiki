@@ -1,4 +1,4 @@
-**Technical Documentation**
+[[Technical Documentation|Technical-Documentation]]
 
 **GISDK**
 - [[GISDK Style Guide|GISDK-Style-Guide]]
