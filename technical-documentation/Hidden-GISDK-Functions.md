@@ -1,4 +1,5 @@
-[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) » **Hidden GISDK Functions**
+[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
+**Hidden GISDK Functions**
 
 # Purpose
 There are thousands of undocumented functions in the GISDK language. When you ask Caliper support how to a specific task, they will often respond with one of these functions that do exactly what you want. The purpose of this page is to catalog these as we learn about them. Please feel free to contribute, but make sure to use consistent formatting for each function entry to keep this page clean and useful.
