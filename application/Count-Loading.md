@@ -1,6 +1,6 @@
 [**HOME**](Home) » [**APPLICATION**](Application) » **Count Loading**
 
-## Overview
+# Overview
 
 `gisdk_tools` contains a generalized count loading macro `Load Counts` that has
 a number of powerful features. The macro is designed to be called from any GISDK
@@ -17,7 +17,7 @@ Reasons to use this:
   * Provides feedback on counts to facilitate manual review
   * General enough to be applied to any TransCAD network
 
-## Setup
+# Setup
 
 The macro itself has a detailed header comment that explains what each input
 variable is. The bottom of the script has a `load counts` dbox that can act as
@@ -31,7 +31,7 @@ add-ins in TransCAD and does not provide those basic steps. If you are not, see 
 TransCAD help page "Installing and Running Add-Ins" or look to model user's
 guides for concrete examples.
 
-## The Dialog Box
+# The Dialog Box
 
 ![](images/count_loading/dialog_box.png)
 
@@ -72,7 +72,7 @@ count loading macro for the OahuMPO master highway network and count layers.
 Pressing "Load Counts" will start the process. The "Clear Workspace" button is
 provided to quickly reset all open items if the procedure crashes.
 
-## How it works
+# How it works
 
 The key concept in this approach is that a line is drawn through the count
 point perpendicular to the nearest link. Links that intersect with this line
@@ -92,7 +92,7 @@ the simplest example where a 4-lane freeway is represented by two, one-way
 links. Each link has 2 lanes. In this case, the count volume will be divided
 between the two links evenly.
 
-## Notes on Road Name
+# Notes on Road Name
 
 The road name field is critical in differentiating links that belong together
 or to other facilities. As a result, care should be taken to make sure the field
@@ -116,7 +116,7 @@ Scenario 2:
 You have two count points at the same facility. One is for the GP lanes while
 the other is for HOT. In this case, use a different road name for the HOT lanes.
 
-## Manual Review
+# Manual Review
 
 In addition to tagging the count's station ID and volume, the procedure also
 keeps track of a number of things to facilitate manual review. Upon completion,

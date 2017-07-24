@@ -1,6 +1,6 @@
 Welcome to the gisdk_tools (GT) wiki!
 
-## Quick navigation
+# Quick navigation
 
 | About GT             | Application              | Setup Guide          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
@@ -10,7 +10,7 @@ Welcome to the gisdk_tools (GT) wiki!
 
 <a name="overview"/>
 
-## GT Overview
+# GT Overview
 
 Placeholder text
 
