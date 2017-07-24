@@ -45,4 +45,5 @@ For example, to add in the destination choice tool, add
 
 `Distribution.rsc`
 
-to your `.lst` file.
+to your `.lst` file. This file contains a macro for both gravity and destination
+choice models.
