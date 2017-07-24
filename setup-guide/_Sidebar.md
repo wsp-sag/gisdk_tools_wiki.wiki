@@ -1,5 +1,4 @@
 **Setup**
 
-- [[Setup Submodule|setup-submodule]]
-- [[Setup GISDK|setup-gisdk]]
-- [[Count Loading|Count-Loading]]
+- [[Setup Submodule|Setup-Submodule]]
+- [[Setup GISDK|Setup-GISDK]]

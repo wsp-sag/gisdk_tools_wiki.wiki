@@ -1,5 +1,5 @@
 **Technical Documentation**
 
 **GISDK**
-- [[GISDK Style Guide|gisdk-style-guide]]
-- [[Hidden GISDK Functions|hidden-gisdk-functions]]
+- [[GISDK Style Guide|GISDK-Style-Guide]]
+- [[Hidden GISDK Functions|Hidden-GISDK-Functions]]
