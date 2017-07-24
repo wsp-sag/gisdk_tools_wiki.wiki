@@ -11,11 +11,15 @@ the development work of any travel model.
 
 First, read the following information on working with submodules.
 
-- [From the command line](https://github.com/blog/2104-working-with-submodules)
+- [From the command line](https://github.com/blog/2104-working-with-submodules)  
 -[In SourceTree](https://blog.sourcetreeapp.com/2012/02/01/using-submodules-and-subrepositories/)
 
 Understanding the steps in either of these guides will allow you to bring GT
-into your projects using the same approach.
+into your projects using the same approach. As a general rule, it is best if the
+`gisdk_tools` folder is in the same folder as the other GISDK code. Hickory, for
+example:
+
+![](images/setup/hickory_src.png)
 
 # Updating the GT submodule
 
