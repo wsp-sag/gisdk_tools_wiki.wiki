@@ -1,3 +1,6 @@
+[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
+**GISDK Style Guide**
+
 Properly written code is easier to read, follow, debug, and improve. Taking a small amount of time to write clean code will save you and others a significant amount of time in the future.
 
 These are styles and conventions that we have begun to implement in our work at PB. They are subject to change and/or evolution as more developers join the projects. We invite others involved with TransCAD development to participate.
