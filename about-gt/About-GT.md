@@ -14,4 +14,4 @@ benefits, but top among them include:
 At the highest level of organization, GT has two major components:
 
 - [[Macros|Macros]] - A library of tools for numerous applications
-- [[gplyr|gplyr]] - a GISDK implementation of dplyr/tidyr from R
+- [[gplyr|About-gplyr]] - a GISDK implementation of dplyr/tidyr from R

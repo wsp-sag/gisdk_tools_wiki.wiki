@@ -53,3 +53,9 @@ df.group_by({"Size", "Color"})
 summary.Count = {"sum", "average"}
 df.summarize(summary)
 ```
+
+# Unit testing
+
+`gplyr` makes use of some basic unit testing script (`Macro "test gplyr"`).
+These functions read/write/munge the example data files and compare them to
+known outputs. If making a change or a pull request, these checks must pass.
