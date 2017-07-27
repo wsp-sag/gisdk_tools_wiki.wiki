@@ -21,3 +21,8 @@ macros, likely to be used in many different top level libraries, are stored in [
 From there, the other scripts high-level functions by what they do. For example,
 the macros to execute gravity or destination choice models are stored in
 [Distribution.rsc](https://github.com/pbsag/gisdk_tools/blob/master/Distribution.rsc).
+
+Later, functions and scripts related to network processing (highway and transit
+managers and count loading) were placed into the `network_tools` folder.
+Utilities specific to these tools are in the `network_utilities` script in the
+same folder.
