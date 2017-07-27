@@ -1,5 +1,5 @@
 [**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-[**gplyr Functions**](gplyr-Functions) » **Output Functions**
+[**GPLYR METHODS**](gplyr-Methods) » **Output Functions**
 
 These functions focus on writing out data from a data frame.
 

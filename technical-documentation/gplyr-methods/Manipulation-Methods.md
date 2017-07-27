@@ -1,5 +1,5 @@
 [**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-[**gplyr Functions**](gplyr-Functions) » **Manipulation Functions**
+[**GPLYR METHODS**](gplyr-Methods) » **Manipulation Functions**
 
 These functions focus on munging data inside a data frame.
 

@@ -1,5 +1,5 @@
 [**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-**gplyr Functions**
+**gplyr Methods**
 
 The gplyr functions are organized into the following groups:
 

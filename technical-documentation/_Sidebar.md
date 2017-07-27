@@ -5,4 +5,4 @@
 - [[Hidden GISDK Functions|Hidden-GISDK-Functions]]
 
 **Function Documentation**
-- [[gplyr Functions|gplyr-Functions]]
+- [[gplyr Methods|gplyr-Methods]]
