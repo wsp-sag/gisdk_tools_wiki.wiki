@@ -20,12 +20,12 @@ which has been designed to be light weight and easy to learn.
 Each scenario must have a copy of this file as an input.  It is located in the
 top level of the scenario directory.
 
-![PList Location](images/project_list_location.png)
+![PList Location](images/highway_manager/project_list_location.png)
 
 The file contains a single column named "ProjID" along with a list of project
 IDs that will be included in the scenario.
 
-![PList](images/project_list.png)
+![PList](images/highway_manager/project_list.png)
 
 This file must be present even if no projects are being included in the scenario
 (a base year network).  In this case, the "ProjID" column would simply be blank.
