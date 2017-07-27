@@ -13,5 +13,5 @@ Each should contain:
 - Inputs
 - Returns (outputs)
 
-*Note: Doxygen or Sphinx/Breate could be investigated, as GISDK uses the /* */
-commenting style.*
+*Note: Doxygen or Sphinx/Breate could be investigated, as GISDK uses the same
+commenting style as C++.*
