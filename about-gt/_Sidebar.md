@@ -1,4 +1,4 @@
 [[About GT|About-GT]]
 
-- [[Macros|Macros]]
+- [[Macros|About-Macros]]
 - [[gplyr|About-gplyr]]
