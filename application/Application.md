@@ -1,3 +1,3 @@
-[**HOME**](Home) » **Application**
+**[[HOME|Home]] » APPLICATION**
 
 Placeholder text

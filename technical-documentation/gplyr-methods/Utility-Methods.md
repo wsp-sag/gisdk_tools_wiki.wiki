@@ -1,5 +1,5 @@
-[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-[**GPLYR METHODS**](gplyr-Methods) » **Utility Functions**
+**[[HOME|Home]] » [[TECHNICAL DOCUMENTATION|Technical-Documentation]] » [[GPLYR
+METHODS|gplyr-Methods]] » UTILITY METHODS**
 
 These functions provide tools to get meta information from a data frame. The
 number of columns, if it is empty, etc.

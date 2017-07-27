@@ -1,5 +1,5 @@
-[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-[**GPLYR METHODS**](gplyr-Methods) » **Input Functions**
+**[[HOME|Home]] » [[TECHNICAL DOCUMENTATION|Technical-Documentation]] » [[GPLYR
+METHODS|gplyr-Methods]] » INPUT METHODS**
 
 These functions focus on reading data into a data frame.
 

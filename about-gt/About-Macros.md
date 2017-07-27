@@ -1,4 +1,4 @@
-[**HOME**](Home) » [**ABOUT GT**](About-GT) » **Macros**
+**[[HOME|Home]] » [[ABOUT GT|About-GT]] » ABOUT MACROS**
 
 # Overview
 

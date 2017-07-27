@@ -1,6 +1,3 @@
-[**HOME**](Home) » [**TECHNICAL DOCUMENTATION**](Technical-Documentation) »
-**gplyr Methods**
-
 **[[HOME|Home]] » [[TECHNICAL DOCUMENTATION|Technical-Documentation]] » GPLYR
 METHODS**
 

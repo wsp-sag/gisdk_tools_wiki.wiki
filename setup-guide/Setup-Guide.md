@@ -1,4 +1,4 @@
-[**HOME**](Home) » **Setup Guide**
+**[[HOME|Home]] » SETUP GUIDE**
 
 # Overview
 

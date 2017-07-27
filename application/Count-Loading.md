@@ -1,4 +1,4 @@
-[**HOME**](Home) » [**APPLICATION**](Application) » **Count Loading**
+**[[HOME|Home]] » [[APPLICATION|Application]] » COUNT LOADING**
 
 # Overview
 

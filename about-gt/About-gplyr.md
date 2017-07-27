@@ -1,4 +1,4 @@
-[**HOME**](Home) » [**ABOUT GT**](About-GT) » **gplyr**
+**[[HOME|Home]] » [[ABOUT GT|About-GT]] » ABOUT GPLYR**
 
 # Overview
 

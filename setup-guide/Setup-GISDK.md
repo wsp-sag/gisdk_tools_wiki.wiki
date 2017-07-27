@@ -1,4 +1,4 @@
-[**HOME**](Home) » [**SETUP GUIDE**](Setup-Guide) » **Setup GISDK**
+**[[HOME|Home]] » [[SETUP GUIDE|Setup-Guide]] » SETUP GISDK**
 
 # The .lst file
 

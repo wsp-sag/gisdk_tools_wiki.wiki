@@ -1,4 +1,4 @@
-[**HOME**](Home) » **About GT**
+**[[HOME|Home]] » ABOUT GT**
 
 # Overview
 

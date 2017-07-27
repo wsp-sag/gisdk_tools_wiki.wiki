@@ -1,4 +1,4 @@
-[**HOME**](Home) » **Technical Documentation**
+**[[HOME|Home]] » TECHNICAL DOCUMENTATION**
 
 # Overview
 
