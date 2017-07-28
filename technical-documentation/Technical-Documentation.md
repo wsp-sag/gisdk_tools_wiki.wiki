@@ -13,5 +13,10 @@ Each should contain:
 - Inputs
 - Returns (outputs)
 
+This wiki uses [canonical links](https://help.github.com/articles/getting-permanent-links-to-files/) to
+link to each function. These links will always point to the same revision
+number and line number. If functions are updated to use different arguments,
+these links must be updated to reflect those changes.
+
 *Note: Doxygen or Sphinx/Breate could be investigated, as GISDK uses the same
 commenting style as C++.*
