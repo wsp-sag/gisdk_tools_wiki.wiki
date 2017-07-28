@@ -6,4 +6,4 @@
 
 **Function Documentation**
 - [[gplyr Methods|gplyr-Methods]]
--[[Macros|Macros]]
+- [[Macros|Macros]]
