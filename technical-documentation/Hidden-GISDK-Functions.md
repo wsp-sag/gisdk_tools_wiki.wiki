@@ -68,3 +68,19 @@ opts.[Split Links] = "False"
 opts.[Target Nodes] = nLyr + "|" + targetNodeSet
 ConnectCentroid(lLyr,nLyr + "|" + centroidSet,opts)
 ```
+
+### RunMacro("TC40 create Route System subset ex")
+This function takes a selection set of routes from one line layer and
+creates a new route system on another layer. It assumes the exact same
+IDs are present (in the same order), and so it doesn't handle underlying
+highway link changes.   
+`RunMacro(
+  "TC40 create Route System subset ex",
+  rs_lyr, setname, null, null, 1, False, null, scenarioRouteFile
+)`
+  * `rs_lyr` - string - name of route layer  
+  * `setname` - string - name of selection set of routes to copy  
+  * `scenarioRouteFile` - string - path to new route system to create 
+
+
+_Returns_: Creates a new route file  
