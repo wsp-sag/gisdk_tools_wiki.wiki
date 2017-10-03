@@ -8,6 +8,7 @@
 - [Clear Directory](https://github.com/pbsag/gisdk_tools/blob/63533318e37bf6093db4a21fdfd73121e9a5b0d6/ModelUtilities.rsc#L508-L511)
 - [Close All](https://github.com/pbsag/gisdk_tools/blob/4ec2cf0ccdebd63b068c3948d355f304d491938f/ModelUtilities.rsc#L6-L17)
 - [Copy Directory](https://github.com/pbsag/gisdk_tools/blob/63533318e37bf6093db4a21fdfd73121e9a5b0d6/ModelUtilities.rsc#L461-L482)
+- [Delete Directory](https://github.com/pbsag/gisdk_tools/blob/4ff1a8e66bc1ee3619ae26ec1550a1b238bb1d7a/ModelUtilities.rsc#L1422-L1430)
 - [Create Map](https://github.com/pbsag/gisdk_tools/blob/63533318e37bf6093db4a21fdfd73121e9a5b0d6/ModelUtilities.rsc#L1215-L1237)
 - [Destroy Progress Bars](https://github.com/pbsag/gisdk_tools/blob/4ec2cf0ccdebd63b068c3948d355f304d491938f/ModelUtilities.rsc#L55-L60)
 - [Destroy Stopwatches](https://github.com/pbsag/gisdk_tools/blob/4ec2cf0ccdebd63b068c3948d355f304d491938f/ModelUtilities.rsc#L71-L75)
