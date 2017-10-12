@@ -3,7 +3,7 @@
 
 These functions focus on writing out data from a data frame.
 
-[update_view](https://github.com/pbsag/gisdk_tools/blob/dd8f0a0470e03c49e06ab8cba611517aa81979f1/gplyr/gplyr.rsc#L630-L642)   
+[update_view](https://github.com/pbsag/gisdk_tools/blob/7e169ab5de7b7deb12aeb7a3f23a9a711b2e1d10/gplyr/gplyr.rsc#L657-L669)   
 [update_bin](https://github.com/pbsag/gisdk_tools/blob/dd8f0a0470e03c49e06ab8cba611517aa81979f1/gplyr/gplyr.rsc#L669-L677)  
 [write_csv](https://github.com/pbsag/gisdk_tools/blob/dd8f0a0470e03c49e06ab8cba611517aa81979f1/gplyr/gplyr.rsc#L357-L365)  
 [write_bin](https://github.com/pbsag/gisdk_tools/blob/dd8f0a0470e03c49e06ab8cba611517aa81979f1/gplyr/gplyr.rsc#L411-L418)  

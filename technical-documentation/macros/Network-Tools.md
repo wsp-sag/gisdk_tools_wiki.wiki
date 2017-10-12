@@ -63,4 +63,4 @@ processes dealing with networks.
 - [Get Local Azimuth](https://github.com/pbsag/gisdk_tools/blob/12c3b62ded7b4794e4964aa811ebdc3665d0edb4/network_tools/network_utilities.rsc#L162-L173)
 - [Copy RTS Files](https://github.com/pbsag/gisdk_tools/blob/12c3b62ded7b4794e4964aa811ebdc3665d0edb4/network_tools/network_utilities.rsc#L202-L232)
 - [Get RTS Highway File](https://github.com/pbsag/gisdk_tools/blob/12c3b62ded7b4794e4964aa811ebdc3665d0edb4/network_tools/network_utilities.rsc#L294-L310)
-- [Create Simple Highway Net](https://github.com/pbsag/gisdk_tools/blob/12c3b62ded7b4794e4964aa811ebdc3665d0edb4/network_tools/network_utilities.rsc#L345-L373)
+- [Create Simple Highway Net](https://github.com/pbsag/gisdk_tools/blob/7e169ab5de7b7deb12aeb7a3f23a9a711b2e1d10/network_tools/network_utilities.rsc#L345-L375)
