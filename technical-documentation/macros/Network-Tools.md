@@ -54,6 +54,10 @@ calls the others.
 A test macro showing how to call the `Load Counts` macro (without the dbox) can
 be seen [here](https://github.com/pbsag/gisdk_tools/blob/63533318e37bf6093db4a21fdfd73121e9a5b0d6/network_tools/load_counts.rsc#L545-L561).
 
+## Delay Allocation Method
+
+- [Delay Allocation](https://github.com/pbsag/gisdk_tools/blob/7e169ab5de7b7deb12aeb7a3f23a9a711b2e1d10/network_tools/delay_allocation/delay_allocation.rsc#L12-L75)
+
 ## Network Utilities
 
 These macros are basic/general enough to be used in the creation of other
