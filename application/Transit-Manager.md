@@ -4,33 +4,6 @@
 
 `gisdk_tools` contains a generalized transit manager. Given a list of project IDs, it transfers routes from a master highway network to a scenario highway network. It also includes reporting features to review how well the process performed.
 
-# Setup (for developers)
-
-This manager is a macro designed to be called during the scenario creation
-process of a model run, and as a result, has no associated GUI. While a
-stand-alone GUI could be developed, it would inevitably lead to a
-more-complicated scenario creation process.
-
-After bringing in `gisdk_tools` as a submodule to your project, simply call
-the main macro with the appropriate arguments. See the example below.
-
-```
-Macro "test"
-
-  model_dir = "Y:\\projects/OahuMPO/Repo"
-  scen_dir = model_dir + "/scenarios/test"
-  opts = null
-  opts.master_rts = model_dir + "/generic/inputs/master_network/Oahu Route System 102907.rts"
-  opts.scen_hwy = scen_dir + "/inputs/network/Scenario Line Layer.dbd"
-  opts.proj_list = scen_dir + "/TransitProjectList.csv"
-  opts.centroid_qry = "[Zone Centroid] = 'Y'"
-  opts.output_rts_file = "Scenario Route System.rts"
-  RunMacro("Transit Project Management", opts)
-
-  ShowMessage("Done")
-EndMacro
-```
-
 # How it works
 
 In the master route system, each route includes specific stop locations. These
@@ -131,3 +104,30 @@ on the master route system. If included in the stop attribute table, any stops
 marked with a 1 will be used to help build the route path, but are then removed.
 In this way, stops can be used as guide posts for the route without providing
 accessibility where none should exist.
+
+# Setup (for developers)
+
+This manager is a macro designed to be called during the scenario creation
+process of a model run, and as a result, has no associated GUI. While a
+stand-alone GUI could be developed, it would inevitably lead to a
+more-complicated scenario creation process.
+
+After bringing in `gisdk_tools` as a submodule to your project, simply call
+the main macro with the appropriate arguments. See the example below.
+
+```
+Macro "test"
+
+  model_dir = "Y:\\projects/OahuMPO/Repo"
+  scen_dir = model_dir + "/scenarios/test"
+  opts = null
+  opts.master_rts = model_dir + "/generic/inputs/master_network/Oahu Route System 102907.rts"
+  opts.scen_hwy = scen_dir + "/inputs/network/Scenario Line Layer.dbd"
+  opts.proj_list = scen_dir + "/TransitProjectList.csv"
+  opts.centroid_qry = "[Zone Centroid] = 'Y'"
+  opts.output_rts_file = "Scenario Route System.rts"
+  RunMacro("Transit Project Management", opts)
+
+  ShowMessage("Done")
+EndMacro
+```
