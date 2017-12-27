@@ -5,5 +5,4 @@
 - [[Hidden GISDK Functions|Hidden-GISDK-Functions]]
 
 **Function Documentation**
-- [[gplyr Methods|gplyr-Methods]]
-- [[Macros|Macros]]
+- [[All Functions|All-Functions]]
