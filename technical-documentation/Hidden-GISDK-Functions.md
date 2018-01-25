@@ -18,6 +18,17 @@ Example
 
 # Functions
 
+### SetTurnMovementTolerances()  
+Sets tolerances (in degrees) that define movement types.  
+`SetTurnMovementTolerances(uturn_degrees, through_degrees)`
+  * `uturn_degrees` - int - Degrees (around 180) that are considered a u-turn. Default is 10.
+  * `through_degrees` - int - Degrees (around 0) that are considered a through movement. Default is 30.
+
+_Returns_: "None"
+```
+SetTurnMovementTolerances(10, 30)
+```
+
 ### RunMacro("G30 new map")
 Quickly creates a new map from a geographic file. Also establishes default layer settings.  
 Basically, this is the macro run when you drag/drop or open a geographic file in TC.  
