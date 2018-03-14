@@ -33,7 +33,7 @@ Because the scenario route system is created by linking stops together, stops
 also work as guideposts. If a route takes an odd path to serve additional
 areas, the stops placed along that path will make sure the scenario route
 matches. If a scenario route does not match well, consider adding more stops
-(or shape points).
+(or shape stops - see below).
 
 ## TransitProjectList.csv
 
