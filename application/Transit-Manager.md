@@ -20,19 +20,20 @@ haven't changed.
 
 ## Master Transit Route System
 
-The first requirement is that the model make use of a master route system. This
+The first requirement is that the model makes use of a master route system. This
 route system would have every route of interest coded. Scenarios are then created
 by choosing from these master routes. As a result, each master route must have a
-project ID in a field labelled "ProjID". Multiple routes can have the same
+project ID in a field labeled "ProjID". Multiple routes can have the same
 project ID. This allows them to be grouped and turned on or off together. This
 is particularly helpful given the need to break real-world transit routes into
 two, directional routes in the model. Including "Project 1" in a scenario can
-turn on both the east- and west-bound sections of that project.
+turn on both the east- and westbound sections of that project.
 
 Because the scenario route system is created by linking stops together, stops
-also work as guide posts. If a route takes an odd path to serve additional
+also work as guideposts. If a route takes an odd path to serve additional
 areas, the stops placed along that path will make sure the scenario route
-matches. If a scenario route does not match well, consider adding more stops.
+matches. If a scenario route does not match well, consider adding more stops
+(or shape points).
 
 ## TransitProjectList.csv
 
@@ -50,13 +51,10 @@ attribute will be used.
 
 ![](images/transit_manager/transitprojectlist2.png)
 
-The solution here is to move the orange stop to the correct blue node in the
-master network.
-
 ## rts_creation_results.csv
 
 This report will be located in the same directory as the scenario route system
-created by the transit manager. It contains information useful to determine if
+created by the transit manager. It contains information used to determine if
 the transfer process worked well.
 
 ![](images/transit_manager/rts_creation_results.png)
@@ -75,7 +73,7 @@ be longer or shorter than the master route.
 
 Sometimes, the scenario route will be longer than the master route. This usually
 happens when the spatial join assigns a stop to an incorrect scenario node. The
-shortest path then might require that the route loop back to reach that node. In
+shortest path might require that the route loop back to reach that node. In
 the image below, the master route is on the left. The nearest blue node to the
 orange stop is on a different link. Because the stop and node are very near
 each other, the spatial join assumes the stop must be on that node. This results
@@ -84,6 +82,8 @@ opposing directions of a highway.
 
 ![](images/transit_manager/route_too_long.png)
 
+The solution here is to move the orange stop to the correct blue node in the
+master network.
 
 ## Scenario route is too short
 
@@ -102,7 +102,7 @@ to be a different route than what is coded in the master route.
 To address this, the transit manager can make use of a `shape_stop` attribute
 on the master route system. If included in the stop attribute table, any stops
 marked with a 1 will be used to help build the route path, but are then removed.
-In this way, stops can be used as guide posts for the route without providing
+In this way, stops can be used as guideposts for the route without providing
 accessibility where none should exist.
 
 # Setup (for developers)
