@@ -80,7 +80,7 @@
 
 ## Distribution.rsc
   * [[Gravity|All-Functions-Gravity]]  
-  * [[GT - Destination Choice NLM|All-Functions-GT-Destination-Choice-NLM]]  
+  * [[GT - Destination Choice NLE|All-Functions-GT-Destination-Choice-NLE]]  
 
 ## Generation.rsc
   * HH Marginal Creation  
