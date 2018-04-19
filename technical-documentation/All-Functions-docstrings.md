@@ -7,14 +7,14 @@ directory (and subdirectories) and pulls out macro names into a markdown file.
 To create a sub-page with detailed macro documentation, use a comment block
 above the macro like so:
 
- /\*doc
- These are detailed comments. Markdown is supported
+ /\*doc  
+ These are detailed comments. Markdown is supported  
  \* /
 
 To not document a macro, use "/\*dontdoc" to open the comment block like so:
 
- /\*dontdoc
- Some comments for an internal macro not meant to be called directly.
+ /\*dontdoc  
+ Some comments for an internal macro not meant to be called directly.  
  \* /
 
 Inputs
