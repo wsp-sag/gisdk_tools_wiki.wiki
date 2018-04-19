@@ -1,3 +1,5 @@
+**[[Back to All Functions|All-Functions]]**
+
 # Macro "docstrings" (dir)
 
 This is a simple text file parser that runs through every .rsc file in a
