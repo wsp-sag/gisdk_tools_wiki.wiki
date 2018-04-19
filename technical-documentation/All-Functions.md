@@ -13,15 +13,7 @@
 
 ## delay_allocation.rsc
   * Delay Allocation  
-  * da initial calculations  
-  * da classify benefits  
-  * da allocate secondary benefits  
-  * da allocate primary benefits  
-  * da add cost info  
-  * da mapping  
-  * Prepare Dist Est File  
-  * Distance to Project  
-  * test da  
+  * [[test da|All-Functions-test-da]]  
 
 ## delay_allocation_gui.rsc
   * Benefits  
@@ -31,7 +23,7 @@
   * Assign FT to Ramps  
 
 ## HighwayProjectManagement.rsc
-  * Highway Project Management  
+  * [[Highway Project Management|All-Functions-Highway-Project-Management]]  
   * Get Project Groups  
   * Get Project Attributes  
   * Get Project's Group  
@@ -87,10 +79,8 @@
   * OUE Assignment  
 
 ## Distribution.rsc
-  * Gravity  
-  * GT - Destination Choice NLM  
-  * Calc DC Matrix Cores  
-  * Expand Matrix to All Centroids  
+  * [[Gravity|All-Functions-Gravity]]  
+  * [[GT - Destination Choice NLM|All-Functions-GT-Destination-Choice-NLM]]  
 
 ## Generation.rsc
   * HH Marginal Creation  
