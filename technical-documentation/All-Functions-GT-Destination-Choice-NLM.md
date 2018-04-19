@@ -56,24 +56,28 @@ Inputs (all in a named array)
     * String
     * Path to the parameter file. This file contains the utility coefficients.
       It is specified by time period, purpose, and market segment.
-    * For Example:
+    * For Example:  
+    
 | Period | Purpose | Segment | Section | Term     | Value | Description                         |
 |--------|---------|---------|---------|----------|-------|-------------------------------------|
 | PK     | HBW     | inc1    | coeff   | size     | 1     | coefficient of attraction size term |
 | PK     | HBW     | inc1    | param   | dist_cap | 7     | cap on distance polynomial          |
+
   * vars_file
     * String
     * Path to the variables file. This file contains the variables used and
       their source file. For DC, there is only one alternative: "Destinations"
       (or whatever you've called it in the dcm file). Variables that can be
       included in the file: {purpose}, {segment}, {period}
-    * For example:
-    | alternative  | variable     | source                                 |
-    |--------------|--------------|----------------------------------------|
-    | Destinations | logsum       | mc_mtx.logsum_{purpose}_{segment}_ROOT |
-    | Destinations | dist         | hwy_skim.dist_capped                   |
-    | Destinations | size         | zone_tbl.dc_size                       |
-    | Destinations | shadow_price | zone_tbl.shadow_price                  |
+    * For example:  
+    
+| alternative  | variable     | source                                 |
+|--------------|--------------|----------------------------------------|
+| Destinations | logsum       | mc_mtx.logsum_{purpose}_{segment}_ROOT |
+| Destinations | dist         | hwy_skim.dist_capped                   |
+| Destinations | size         | zone_tbl.dc_size                       |
+| Destinations | shadow_price | zone_tbl.shadow_price                  |
+    
       * The source file (e.g. hwy_skim) must match the source file names
         setup in the template mdl file. 'size' and 'shadow_price' are required
         variables as well as 'zone_tbl' and 'hwy_skim' sources.
