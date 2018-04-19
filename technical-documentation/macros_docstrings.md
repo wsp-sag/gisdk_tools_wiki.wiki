@@ -1,0 +1,22 @@
+Macro "docstrings" (dir)
+
+This is a simple text file parser that runs through every .rsc file in a
+directory (and subdirectories) and pulls out macro names into a markdown file.
+To create a sub-page with detailed macro documentation, use a comment block
+above the macro like so:
+
+ /\*doc
+ These are detailed comments. Markdown is supported
+ \* /
+
+To not document a macro, use "/\*dontdoc" to open the comment block like so:
+
+ /\*dontdoc
+ Some comments for an internal macro not meant to be called directly.
+ \* /
+
+Inputs
+  * dir
+    * String
+    * Full path of the directory to document. All .rsc files inside will be
+      documented.

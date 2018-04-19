@@ -3,55 +3,12 @@
 ## template_model_gui.rsc
   * Full Model Run  
   * Main  
-  * Remove Scenario  
   * Scenario Settings  
   * Wrapper  
   * Init MODELARGS  
   * Fixed OD Run  
 
 ## gplyr.rsc
-  * is_empty  
-  * check_name  
-  * uncheck_name  
-  * copy  
-  * colnames  
-  * coltypes  
-  * get_vector  
-  * ncol  
-  * nrow  
-  * check  
-  * mutate  
-  * rename  
-  * write_csv  
-  * write_bin  
-  * colwidths  
-  * read_view  
-  * read_bin  
-  * read_csv  
-  * read_dbd  
-  * update_view  
-  * new_field_width  
-  * update_bin  
-  * read_mtx  
-  * create_view  
-  * unique_view_name  
-  * create_editor  
-  * remove  
-  * select  
-  * in  
-  * group_by  
-  * ungroup  
-  * summarize  
-  * filter  
-  * left_join  
-  * unite  
-  * separate  
-  * spread  
-  * gather  
-  * bind_rows  
-  * bin_field  
-  * unique  
-  * arrange  
   * test gplyr  
 
 ## delay_allocation.rsc
@@ -87,13 +44,20 @@
   * Move Project To Group  
 
 ## TransitProjectManagement.rsc
-  * test  
+  * test tpm  
   * Transit Project Management  
   * Create Scenario Route System  
   * Update Scenario Attributes  
   * Check Scenario Route System  
   * Convert ProjID to RouteID  
   * Get Route Length  
+
+## create_networks.rsc
+  * Create Simple Highway Net  
+  * GT - Create Highway Networks  
+  * GT - Create Transit Networks  
+  * GT - Set Mode Table Opts  
+  * GT - Filter Transit Settings  
 
 ## load_counts.rsc
   * Load Counts  
@@ -105,7 +69,13 @@
   * Get Local Azimuth  
   * Copy RTS Files  
   * Get RTS Highway File  
-  * Create Simple Highway Net  
+  * GT - Read Net Fields File  
+
+## skimming.rsc
+  * GT - Highway Skim  
+  * GT - Transit Skim  
+  * GT - Fill Skim Intrazonals  
+  * Check Skim For Disconnected Centroids  
 
 ## AreaType.rsc
   * Area Type  
@@ -118,9 +88,9 @@
 
 ## Distribution.rsc
   * Gravity  
-  * Destination Choice  
+  * GT - Destination Choice NLM  
   * Calc DC Matrix Cores  
-  * Aggregate Distribution Matrices  
+  * Expand Matrix to All Centroids  
 
 ## Generation.rsc
   * HH Marginal Creation  
@@ -129,12 +99,12 @@
   * Balance  
 
 ## Mode.rsc
-  * GT - Mode Choice  
   * GT - Mode Choice NLM  
-  * GT - Combine MC Matrices  
+  * GT - prepare variable table  
   * GT - Get Utility Variables  
   * GT - Set Utility Variables  
   * GT - Clear Utility Variables  
+  * GT - Update NLM Sources  
 
 ## ModelUtilities.rsc
   * Close All  
@@ -142,9 +112,18 @@
   * Destroy Stopwatches  
   * Recompile UI?  
   * Read Parameter File  
+  * Propogate Default Parameters  
+  * Is Named Array?  
   * Insert into Opts Array  
   * Write Parameter File  
   * Recursive OptsArray Writing  
+  * Compare Named Arrays  
+  * Flatten Opts Array  
+  * Get Array Type  
+  * Write Named Array  
+  * Read Named Array  
+  * A2S  
+  * S2A  
   * Drop Field  
   * Remove Field  
   * Catalog Files  
@@ -159,17 +138,24 @@
   * Rename Field  
   * Is View?  
   * Field Crosswalk  
-  * field_xwalk_df_csv  
+  * Calculate Fields - Simple  
+  * Calculate Fields  
   * Matrix Crosswalk  
+  * Calculate Cores  
   * Add Cores  
   * Calculate Vector RMSE  
   * Normalize Path  
   * Resolve Path  
   * Normalize Query  
+  * Normalize Expression  
   * Create Map  
   * Get Unique Map Name  
   * Spatial Join  
   * Delete Directory  
+  * Check View for Required Fields  
+  * GT - Combine Matrices  
+  * Compare Text Files  
+  * test file  
 
 ## Summaries.rsc
   * Count Difference Map  
@@ -178,4 +164,4 @@
   * Link Summary by FT and AT  
 
 ## docstrings.rsc
-  * docstrings  
+  * [docstrings](macros_docstrings.md)  
