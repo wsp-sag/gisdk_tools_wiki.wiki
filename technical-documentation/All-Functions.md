@@ -164,4 +164,4 @@
   * Link Summary by FT and AT  
 
 ## docstrings.rsc
-  * [docstrings](macros_docstrings.md)  
+  * [[docstrings|macros_docstrings.md]]  
