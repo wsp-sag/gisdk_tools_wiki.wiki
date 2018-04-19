@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-# Macro "docstrings" (dir)
+### Macro "docstrings" (dir)
 
 This is a simple text file parser that runs through every .rsc file in a
 directory (and subdirectories) and pulls out macro names into a markdown file.

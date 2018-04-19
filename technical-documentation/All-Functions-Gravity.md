@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-# Macro "Gravity" (MacroOpts)
+### Macro "Gravity" (MacroOpts)
 
 Provides a general gravity model that leverages parameter files and abstracts
 away some of the complexity with TransCADs base function.

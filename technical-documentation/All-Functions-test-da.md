@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-# Macro "test da"
+### Macro "test da"
 
 This macro reads the example data and parameters in the GT repository, performs
 the delay allocation method, and then checks the results against known answers.

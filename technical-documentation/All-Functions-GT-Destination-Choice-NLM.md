@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-# Macro "GT - Destination Choice NLM" (MacroOpts)
+### Macro "GT - Destination Choice NLM" (MacroOpts)
 
 This DC function uses the NestedLogitEngine in TC (not the older NLM).
 
