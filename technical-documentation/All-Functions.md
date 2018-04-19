@@ -2,8 +2,8 @@
 
 ## template_model_gui.rsc
   * Full Model Run  
-  * Main  
-  * Scenario Settings  
+  * Main (GUI)  
+  * Scenario Settings (GUI)  
   * Wrapper  
   * Init MODELARGS  
   * Fixed OD Run  
@@ -16,7 +16,7 @@
   * [[test da|All-Functions-test-da]]  
 
 ## delay_allocation_gui.rsc
-  * Benefits  
+  * [[Benefits|All-Functions-Benefits]] (GUI)  
 
 ## HCMCapacity.rsc
   * Hourly Capacity  
@@ -53,7 +53,7 @@
 
 ## load_counts.rsc
   * Load Counts  
-  * load counts  
+  * load counts (GUI)  
   * test load counts  
 
 ## network_utilities.rsc

@@ -14,10 +14,10 @@ the DC model. Thus, this macro has a fundamentally different looping structure
 and steps required to build support for segments on top.
 
 Inputs (all in a named array)
-  * period
+  * `period`
     * String
     * Time of day - e.g. "AM" or "PK". Must match a period in the param_file.
-  * tables
+  * `tables`
     * Named array
     * Defines the file and (optional) selection set to use for each table data
       source. Must be nested by matrix names that match those in the template_mdl
@@ -28,7 +28,7 @@ Inputs (all in a named array)
       * tables.zone_tbl.query = "Select * where parish <> 'Ext'"
         * where "zone_tbl" is the name of one of the table data sources in the
           template_mdl file.
-  * matrices
+  * `matrices`
     * Named array
     * Defines the files and (optional) index to use for each matrix data source.
       Must be nested by matrix names that match those in the template_mdl file.
@@ -42,7 +42,7 @@ Inputs (all in a named array)
       core to use for the distance polynomial. You can specify a different core
       using:
       * matrices.hwy_skim.dist_core = "da_dist"
-  * template_dcm
+  * `template_dcm`
     * String
     * Path to the template model file (.dcm) to use. This file has matrix cores
       and table fields needed to calculate utilities. The coefficients are
@@ -52,7 +52,7 @@ Inputs (all in a named array)
       * hwy_skim
     * Optional mode choice matrix name:
       * mc_mtx
-  * param_file
+  * `param_file`
     * String
     * Path to the parameter file. This file contains the utility coefficients.
       It is specified by time period, purpose, and market segment.
@@ -63,7 +63,7 @@ Inputs (all in a named array)
 | PK     | HBW     | inc1    | coeff   | size     | 1     | coefficient of attraction size term |
 | PK     | HBW     | inc1    | param   | dist_cap | 7     | cap on distance polynomial          |
 
-  * vars_file
+  * `vars_file`
     * String
     * Path to the variables file. This file contains the variables used and
       their source file. For DC, there is only one alternative: "Destinations"
@@ -81,10 +81,10 @@ Inputs (all in a named array)
       * The source file (e.g. hwy_skim) must match the source file names
         setup in the template mdl file. 'size' and 'shadow_price' are required
         variables as well as 'zone_tbl' and 'hwy_skim' sources.
-  * expr_vars
+  * `expr_vars`
     * Optional named array
     * Used to evaluate any {variables} found in the parameter files.
-  * output_matrix
+  * `output_matrix`
     * String
     * Path to the output directory. This is the folder where all outputs will
       be stored.
