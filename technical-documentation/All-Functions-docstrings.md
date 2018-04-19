@@ -21,8 +21,9 @@ To not document a macro, use `/*dontdoc` to open the comment block like so:
  * /
 ```
 
-In addition to creating the .md pages, it also writes relative paths to all
-rsc files to a !Compile_This.lst file in `dir`.
+In addition to creating the .md pages, it also writes relative paths to all rsc
+files to !gisdk_tools.lst in `dir`. This makes it easier to include gisdk_tools
+by copy/pasting  into a project .lst file.
 
 Inputs
   * `dir`
