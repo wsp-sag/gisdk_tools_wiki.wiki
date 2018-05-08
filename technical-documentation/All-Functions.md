@@ -9,6 +9,55 @@
   * Fixed OD Run  
 
 ## gplyr.rsc
+  * [[df|All-Functions-df]]  
+  * [[set_desc|All-Functions-set_desc]]  
+  * [[get_desc|All-Functions-get_desc]]  
+  * [[group_by|All-Functions-group_by]]  
+  * [[ungroup|All-Functions-ungroup]]  
+  * is_empty  
+  * [[copy|All-Functions-copy]]  
+  * colnames  
+  * coltypes  
+  * get_col  
+  * get_vector  
+  * get_row  
+  * to_array  
+  * to_params  
+  * ncol  
+  * nrow  
+  * check  
+  * mutate  
+  * rename  
+  * write_csv  
+  * write_bin  
+  * colwidths  
+  * read_view  
+  * read_bin  
+  * read_csv  
+  * read_dbd  
+  * update_view  
+  * new_field_width  
+  * update_bin  
+  * read_mtx  
+  * create_view  
+  * unique_view_name  
+  * [[view|All-Functions-view]]  
+  * [[create_editor|All-Functions-create_editor]]  
+  * remove  
+  * select  
+  * in  
+  * summarize  
+  * filter  
+  * left_join  
+  * unite  
+  * separate  
+  * spread  
+  * gather  
+  * bind_rows  
+  * bin_field  
+  * unique  
+  * arrange  
+  * norm_expr  
   * test gplyr  
 
 ## delay_allocation.rsc
@@ -80,7 +129,7 @@
 
 ## Distribution.rsc
   * [[Gravity|All-Functions-Gravity]]  
-  * [[GT - Destination Choice NLE|All-Functions-GT-Destination-Choice-NLE]]  
+  * [[GT - Destination Choice NLM|All-Functions-GT-Destination-Choice-NLM]]  
 
 ## Generation.rsc
   * HH Marginal Creation  
@@ -95,6 +144,9 @@
   * GT - Set Utility Variables  
   * GT - Clear Utility Variables  
   * GT - Update NLM Sources  
+  * [[Split Trips by Mode|All-Functions-Split-Trips-by-Mode]]  
+  * [[Calibrate MC|All-Functions-Calibrate-MC]]  
+  * Adjust ASCs  
 
 ## ModelUtilities.rsc
   * Close All  
@@ -117,7 +169,6 @@
   * Drop Field  
   * Remove Field  
   * Catalog Files  
-  * test  
   * List Files in CSV  
   * Copy Directory  
   * Clear Directory  
@@ -133,7 +184,7 @@
   * Matrix Crosswalk  
   * Calculate Cores  
   * Add Cores  
-  * Calculate Vector RMSE  
+  * [[Calculate Vector RMSE|All-Functions-Calculate-Vector-RMSE]]  
   * Normalize Path  
   * Resolve Path  
   * Normalize Query  
@@ -145,7 +196,9 @@
   * Check View for Required Fields  
   * GT - Combine Matrices  
   * Compare Text Files  
-  * test file  
+  * [[Drop Cores|All-Functions-Drop-Cores]]  
+  * [[Is Matrix Open|All-Functions-Is-Matrix-Open]]  
+  * [[Create Directory|All-Functions-Create-Directory]]  
 
 ## Summaries.rsc
   * Count Difference Map  
@@ -154,4 +207,3 @@
   * Link Summary by FT and AT  
 
 ## docstrings.rsc
-  * [[docstrings|All-Functions-docstrings]]  
