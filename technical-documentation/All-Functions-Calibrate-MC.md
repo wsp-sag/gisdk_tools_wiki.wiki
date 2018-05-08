@@ -10,10 +10,10 @@ Inputs
     * Array of strings
     * Names of the model macros (in order) needed to update modal trip matrices.
   * `model_step_args`
-    * Optional array arguments needed for model steps
+    * Optional array of arguments needed for model steps
     * This is limited in functionality due to the syntax for passing arguments
       in TransCAD. Each model step can have one argument. That argument can be
-      an array of arguments.
+      an array of arguments. (See examples below.)
   * `max_iters`
     * Optional numeric
     * Maximum number of iterations to perform calibration.
@@ -51,16 +51,20 @@ In the above example, the NRV model uses a global MODELARGS variable, and
 no arguments are needed to pass directly to the model steps. The example
 below shows how the code would change with a more traditional model architecture.
 
-Example 2:
+Example 2:  
+Given two model steps requring arguments:
 ```
 Macro "Model Step 1" (scenario_directory)
   // does stuff
 EndMacro
 
-Macro "Model Step 2" ({arg1, arg2, arg3})
+Macro "Model Step 2" ({arg1, arg2, arg3}) // note: they must be in an array
   // does more stuff
 EndMacro
+```
 
+You would setup `model_steps` and `model_step_args` like so:
+```
 opts.model_steps = {
   "Model Step 1",
   "Model Step 2"
@@ -73,5 +77,13 @@ RunMacro("Calibrate MC", opts)
 ```
 
 This function requires the model's project code to be more or less modular, 
-with steps able to be called indepenently of the GUI.
+with steps able to be called indepenently of the GUI. If the project code is
+not like this:
 
+  * Option 1
+    * Refactor project code
+  * Option 2 (assuming refactor is not possible)
+    * Write a project-specific equivalent macro that wraps `Modify ASCs` to do
+      a lot of the heavy lifting.
+  * Option 3 (assuming model non-standard outputs prohibit `Modify ASCs`)
+    * In this case, a completely customized calibration algorithm will be needed.
