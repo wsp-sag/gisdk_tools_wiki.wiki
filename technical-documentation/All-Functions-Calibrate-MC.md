@@ -12,8 +12,8 @@ Inputs
   * `model_step_args`
     * Optional array of arguments needed for model steps
     * This is limited in functionality due to the syntax for passing arguments
-      in TransCAD. Each model step can have one argument. That argument can be
-      an array of arguments. (See examples below.)
+      in TransCAD. Each model step can have one argument; however, that argument
+      can be an array of arguments. (See Example 2 below.)
   * `max_iters`
     * Optional numeric
     * Maximum number of iterations to perform calibration.
@@ -73,7 +73,6 @@ opts.model_step_args = {
   "Y:\\projects\\NRV\\repo\\scenarios\\Base_2016",
   {50, "true", "HBW"}
 }
-RunMacro("Calibrate MC", opts)
 ```
 
 This function requires the model's project code to be more or less modular, 
@@ -83,7 +82,9 @@ not like this:
   * Option 1
     * Refactor project code
   * Option 2 (assuming refactor is not possible)
-    * Write a project-specific equivalent macro that wraps `Modify ASCs` to do
+    * Write a project-specific equivalent macro that wraps `Adjust ASCs` to do
       a lot of the heavy lifting.
-  * Option 3 (assuming model non-standard outputs prohibit `Modify ASCs`)
-    * In this case, a completely customized calibration algorithm will be needed.
+  * Option 3 (assuming model non-standard outputs prohibit `Adjust ASCs`)
+    * In this case, a completely customized calibration algorithm will be
+      needed. You can still look to `Adjust ASCs` to understand what is
+      involved.

@@ -8,8 +8,10 @@ Designed to mimic components of R packages `dplyr` and `tidyr`.
 
 Inputs
   * tbl
-    * Optional named array
+    * Optional named array or string
     * Loads table data upon creation. If null, the data frame is created empty.
+      If a string, must be a CSV or BIN file path. See the example below for a
+      named array.
   * desc
     * Optional named array
     * Provides descriptions for each column in the data frame. Names must match

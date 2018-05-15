@@ -101,8 +101,8 @@
   * GT - Filter Transit Settings  
 
 ## load_counts.rsc
-  * Load Counts  
-  * load counts (GUI)  
+  * [[Load Counts|All-Functions-Load-Counts]]  
+  * [[Load Counts UI|All-Functions-Load-Counts-UI]] (GUI)  
   * test load counts  
 
 ## network_utilities.rsc
@@ -139,7 +139,6 @@
 
 ## Mode.rsc
   * GT - Mode Choice NLM  
-  * GT - prepare variable table  
   * GT - Get Utility Variables  
   * GT - Set Utility Variables  
   * GT - Clear Utility Variables  
@@ -152,10 +151,10 @@
   * Close All  
   * Destroy Progress Bars  
   * Destroy Stopwatches  
-  * Recompile UI?  
+  * Recompile UI Check  
   * Read Parameter File  
-  * Propogate Default Parameters  
-  * Is Named Array?  
+  * Propagate Default Parameters  
+  * Is Named Array  
   * Insert into Opts Array  
   * Write Parameter File  
   * Recursive OptsArray Writing  
@@ -177,7 +176,7 @@
   * Add Fields  
   * Add Field Description  
   * Rename Field  
-  * Is View?  
+  * Is View  
   * Field Crosswalk  
   * Calculate Fields - Simple  
   * Calculate Fields  
@@ -207,3 +206,4 @@
   * Link Summary by FT and AT  
 
 ## docstrings.rsc
+  * [[docstrings|All-Functions-docstrings]]  

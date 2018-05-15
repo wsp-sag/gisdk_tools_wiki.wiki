@@ -10,7 +10,6 @@ above the macro like so:
 ```  
  /*doc  
  These are detailed comments. Markdown is supported  
- * /
 ```  
 
 To not document a macro, use `/*dontdoc` to open the comment block like so:
@@ -18,15 +17,15 @@ To not document a macro, use `/*dontdoc` to open the comment block like so:
 ```
  /*dontdoc  
  Some comments for an internal macro not meant to be called directly.  
- * /
 ```
 
-In addition to creating the .md pages, it also writes relative paths to all rsc
-files to !gisdk_tools.lst in `dir`. This makes it easier to include gisdk_tools
-by copy/pasting  into a project .lst file.
+In addition to creating the .md pages, it can also writes relative paths to all
+rsc files to !gisdk_tools.lst in `dir`. This makes it easier to include
+gisdk_tools by copy/pasting into a project .lst file.
 
 Inputs
   * `dir`
-    * String
+    * Optional string
     * Full path of the directory to document. All .rsc files inside will be
       documented.
+    * If null, will prompt user to select a folder.
