@@ -171,7 +171,8 @@
   * List Files in CSV  
   * Copy Directory  
   * Clear Directory  
-  * Perma Join  
+  * [[Join Table To Layer|All-Functions-Join-Table-To-Layer]]  
+  * [[Perma Join|All-Functions-Perma-Join]]  
   * Run R Script  
   * Add Fields  
   * Add Field Description  
