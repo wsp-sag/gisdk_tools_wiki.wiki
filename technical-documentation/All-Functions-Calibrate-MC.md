@@ -5,6 +5,20 @@
 An autocalibration function for GT mode choice models. Wraps the `Adjust ASC`
 function into a while loop that also runs model steps.
 
+This function requires the model's project code to be more or less modular, 
+with steps able to be called indepenently of the GUI. If the project code is
+not like this:
+
+  * Option 1
+    * Refactor project code
+  * Option 2 (assuming refactor is not possible)
+    * Write a project-specific equivalent macro that wraps `Adjust ASCs` to do
+      a lot of the heavy lifting.
+  * Option 3 (assuming model non-standard outputs prohibit `Adjust ASCs`)
+    * In this case, a completely customized calibration algorithm will be
+      needed. You can still look to `Adjust ASCs` to understand what is
+      involved.
+
 Inputs
   * `model_steps`
     * Array of strings
@@ -12,8 +26,8 @@ Inputs
   * `model_step_args`
     * Optional array of arguments needed for model steps
     * This is limited in functionality due to the syntax for passing arguments
-      in TransCAD. Each model step can have one argument; however, that argument
-      can be an array of arguments. (See Example 2 below.)
+      in TransCAD. Each model step can only have one argument; however, that
+      argument can be an array of arguments. (See Example 2 below.)
   * `max_iters`
     * Optional numeric
     * Maximum number of iterations to perform calibration.
@@ -22,8 +36,8 @@ Inputs
     * Optional numeric
     * Value of %RMSE between observed and modelled modal percentages under
       which they are said to match.
-    * Defaults to 0.1.
-  * `target_file`, `coeffs_file`, `modal_trip_matrices`
+    * Defaults to 0.1. ("zero-point-one percent")
+  * `coeffs_file`, `target_file`, `modal_trip_matrices`, `equiv_file`
     * Arguments passed to `Adjust ASCs` macro. See that documentation for details.
       
 Example 1:
@@ -74,17 +88,3 @@ opts.model_step_args = {
   {50, "true", "HBW"}
 }
 ```
-
-This function requires the model's project code to be more or less modular, 
-with steps able to be called indepenently of the GUI. If the project code is
-not like this:
-
-  * Option 1
-    * Refactor project code
-  * Option 2 (assuming refactor is not possible)
-    * Write a project-specific equivalent macro that wraps `Adjust ASCs` to do
-      a lot of the heavy lifting.
-  * Option 3 (assuming model non-standard outputs prohibit `Adjust ASCs`)
-    * In this case, a completely customized calibration algorithm will be
-      needed. You can still look to `Adjust ASCs` to understand what is
-      involved.

@@ -2,10 +2,8 @@
 
 ### Macro "Join Table To Layer" (masterFile, mID, slaveFile, sID, overwrite)
 
-An alternative to Caliper's JoinTableToLayer() macro now works as of TC 8 (it did not work in
-2017); however, the table must have a field that lines up with the ID field
-in the layer. It also fails if there are a different number of records in
-either file. Instead, this macro is more flexible.
+An alternative to Caliper's JoinTableToLayer() macro (now works as of TC 8).
+This version is a little more flexible and intuitive.
 
 Inputs
   * masterFile

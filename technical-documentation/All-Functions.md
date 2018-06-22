@@ -46,9 +46,10 @@
   * remove  
   * select  
   * in  
-  * summarize  
+  * [[summarize_deprecated|All-Functions-summarize_deprecated]]  
+  * [[summarize|All-Functions-summarize]]  
   * filter  
-  * left_join  
+  * [[left_join|All-Functions-left_join]]  
   * unite  
   * separate  
   * spread  
@@ -179,11 +180,11 @@
   * Rename Field  
   * Is View  
   * Field Crosswalk  
-  * Calculate Fields - Simple  
+  * [[Calculate Fields - Simple|All-Functions-Calculate-Fields-Simple]]  
   * Calculate Fields  
   * Matrix Crosswalk  
   * Calculate Cores  
-  * Add Cores  
+  * [[Add Cores|All-Functions-Add-Cores]]  
   * [[Calculate Vector RMSE|All-Functions-Calculate-Vector-RMSE]]  
   * Normalize Path  
   * Resolve Path  
@@ -199,6 +200,11 @@
   * [[Drop Cores|All-Functions-Drop-Cores]]  
   * [[Is Matrix Open|All-Functions-Is-Matrix-Open]]  
   * [[Create Directory|All-Functions-Create-Directory]]  
+  * [[Path has Special Chars|All-Functions-Path-has-Special-Chars]]  
+  * [[Matrix Statistics|All-Functions-Matrix-Statistics]]  
+  * [[Show Warning|All-Functions-Show-Warning]]  
+  * 2A  
+  * 2S  
 
 ## Summaries.rsc
   * Count Difference Map  

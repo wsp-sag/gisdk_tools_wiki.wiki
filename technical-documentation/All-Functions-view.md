@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-### Macro "view" (label)
+### Macro "view" (label) do
 
   Displays the contents of a data frame in a visible editor window in
   TransCAD.
