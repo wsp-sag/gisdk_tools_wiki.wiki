@@ -2,4 +2,4 @@
 
 ### Macro "ungroup"
 
-  Removes any grouping attributes from the data frame
+Removes any grouping attributes from the data frame

@@ -2,4 +2,4 @@
 
 ### Macro "create_editor"
 
-  Deprecated. Now called "view".
+Deprecated. Now called "view".
