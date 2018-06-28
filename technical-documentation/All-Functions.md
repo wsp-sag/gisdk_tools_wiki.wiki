@@ -126,7 +126,7 @@
   * Tag Highway with Area Type  
 
 ## Assignment_Highway.rsc
-  * OUE Assignment  
+  * PUE Assignment  
 
 ## Distribution.rsc
   * [[Gravity|All-Functions-Gravity]]  
@@ -201,7 +201,7 @@
   * [[Is Matrix Open|All-Functions-Is-Matrix-Open]]  
   * [[Create Directory|All-Functions-Create-Directory]]  
   * [[Path has Special Chars|All-Functions-Path-has-Special-Chars]]  
-  * [[Matrix Statistics|All-Functions-Matrix-Statistics]]  
+  * [[Matrix Stats|All-Functions-Matrix-Stats]]  
   * [[Show Warning|All-Functions-Show-Warning]]  
   * 2A  
   * 2S  
@@ -214,3 +214,4 @@
 
 ## docstrings.rsc
   * [[docstrings|All-Functions-docstrings]]  
+  * [[Compile GT|All-Functions-Compile-GT]]  

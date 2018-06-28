@@ -1,6 +1,6 @@
 **[[Back to All Functions|All-Functions]]**
 
-### Macro "docstrings" (dir)
+### Macro "docstrings" (dir, create_lst)
 
 This is a simple text file parser that runs through every .rsc file in a
 directory (and subdirectories) and pulls out macro names into a markdown file.
@@ -29,3 +29,10 @@ Inputs
     * Full path of the directory to document. All .rsc files inside will be
       documented.
     * If null, will prompt user to select a folder.
+  * `create_lst`
+    * Optional true/false
+    * Whether to create the list file (.lst).
+    * If null, will prompt user to choose.
+    
+Returns
+  * The path to the lst file if created.

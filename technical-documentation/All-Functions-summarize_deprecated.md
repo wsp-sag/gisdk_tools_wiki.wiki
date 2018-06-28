@@ -10,7 +10,6 @@ the columns listed as grouping columns in the df.groups property.
 (Set grouping fields using group_by().)
 
 Inputs
-
   * agg
     * Options array listing field and aggregation info e.g.: 
       * agg.weight = {"sum", "avg"} (to sum and average 'weight')
@@ -24,7 +23,6 @@ Inputs
       data frame.
 
 Returns
-
   * A new data frame of the summarized input table object.
   * In the first example above, the aggregated fields would be sum_weight and 
     avg_weight
