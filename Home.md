@@ -12,4 +12,4 @@ Welcome to the gisdk_tools (GT) wiki!
 
 *(Thanks to the creators of the
 [Snowplow](https://github.com/snowplow/snowplow/wiki) wiki, which was used as a
-template for this documentation.)*
+template for this front page.)*
