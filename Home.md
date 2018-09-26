@@ -2,11 +2,11 @@ Welcome to the gisdk_tools (GT) wiki!
 
 # Quick navigation
 
-| About GT             | User's Guides              | Setup          | Technical Documentation                  |
+| About GT             | Setup              | User's Guides          | Technical Documentation                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
-| [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
-| [[About GT\|About-GT]] | [[Guides\|Guides]]       | [[Setup\|Setup]] | [[Technical Documentation\|Technical-Documentation]]|
-| Introducing GT - why we built it and what it does | How to use it | A step-by-step guide to bringing GT into your model | Detailed technical documentation on GT |
+| [[/images/help.png]] | [[/images/tools.png]] | [[/images/users.png]] | [[/images/database.png]] |
+| [[About GT\|About-GT]] | [[Setup\|Setup]] | [[Guides\|Guides]] | [[Technical Documentation\|Technical-Documentation]]|
+| Introducing GT - why we built it and what it does | A step-by-step guide to bringing GT into your model | How to use it | Detailed technical documentation on GT |
 
 
 
