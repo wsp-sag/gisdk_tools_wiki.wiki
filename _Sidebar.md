@@ -1,6 +1,6 @@
 **Home**
 
 - [[About GT|About-GT]]
-- [[Application|Application]]
-- [[Setup Guide|Setup-Guide]]
+- [[Guides|Guides]]
+- [[Setup|Setup]]
 - [[Technical Documentation|Technical-Documentation]]
