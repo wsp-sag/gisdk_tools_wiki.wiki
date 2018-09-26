@@ -1,4 +1,4 @@
-**[[HOME|Home]] » [[APPLICATION|Application]] » COUNT LOADING**
+**[[HOME|Home]] » [[GUIDES|Guides]] » COUNT LOADING**
 
 # Overview
 

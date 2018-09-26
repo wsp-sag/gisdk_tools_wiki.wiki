@@ -1,4 +1,4 @@
-**[[HOME|Home]] » [[SETUP GUIDE|Setup-Guide]] » SETUP SUBMODULE**
+**[[HOME|Home]] » [[SETUP|Setup]] » SETUP SUBMODULE**
 
 # Overview
 
